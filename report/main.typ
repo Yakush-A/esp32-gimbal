@@ -1,4 +1,4 @@
-#import "@preview/typo-stp:0.2.0": *
+#import "@preview/typo-stp:0.2.1": *
 
 // Титульный лист
 #include "document/front-page.typ"
@@ -6,7 +6,9 @@
 #include "document/assignment-sheet.typ"
 
 
-#show: template
+#show: template.with(
+  TNR-math: true,
+)
 
 
 // Содержание
@@ -55,4 +57,9 @@
   "Листинг исходного кода"
 ) <source-code>
 #include "document/source-code.typ"
+
+#appendix(
+  "обязательное",
+  "Ведомость документов"
+) <list-of-documents>
 

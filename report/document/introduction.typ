@@ -1,4 +1,4 @@
-#import "@preview/typo-stp:0.1.1" : introduction
+#import "@preview/typo-stp:0.2.1" : introduction
 #introduction
 
 Современные системы видеосъемки предъявляют повышенные требования 
