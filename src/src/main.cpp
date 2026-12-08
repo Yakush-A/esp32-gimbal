@@ -46,6 +46,8 @@ void setup() {
     mpu6050.setAccOffsets(0.03, 0.03, 0.0);
     mpu6050.setGyroOffsets(2.37, 3.86, 0.0);
 
+    mpu6050.update();
+
     servo_roll.setPeriodHertz(50);
     servo_pitch.setPeriodHertz(50);
 

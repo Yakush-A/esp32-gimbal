@@ -1,0 +1,52 @@
+text:
+  pz:
+    code: "БГУИР КП 6-05-0611-05 126 ПЗ"
+    name-lines:
+      - "Пояснительная записка"
+    pages: 43
+
+  elements:
+    code: "ГУИР.6-05-0611-05.126 ПЭ3"
+    name-lines:
+      - "Перечень элементов"
+    pages: 1
+
+graphics:
+  structural:
+    code: "ГУИР.6-05-0611-05.126 Э1"
+    name-lines:
+      - "Структурная схема устройства"
+    format: "А3"
+
+  functional:
+    code: "ГУИР.6-05-0611-05.126 Э2"
+    name-lines:
+      - "Функциональная электрическая"
+      - "схема блока управления"
+    format: "А3"
+
+  principal:
+    code: "ГУИР.6-05-0611-05.126 Э3"
+    name-lines:
+      - "Принципиальная электрическая"
+      - "схема устройства"
+    format: "А3"
+
+data:
+  footer:
+    code: "ГУИР 6-05-0611-05 126 Д1"
+    title-lines:
+      - "Устройство удаленной"
+      - "стабилизации камеры"
+    doc-type: "Ведомость документов"
+    developer: "Якуш"
+    reviewer: "Одинец"
+    norm-control: ""
+    approver: ""
+    current-page: 1
+    total-pages: 1
+    department: "ЭВМ"
+    group: "450501"
+
+  left:
+    code: "БГУИР КП 6-05-0611-05 126 ПЗ"

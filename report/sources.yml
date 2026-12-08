@@ -1,0 +1,142 @@
+# Список использованных источников (Hayagriva).
+# Ключи цитируются в тексте через @key; нумерацию и оформление
+# по ГОСТ 7.1-2003 выполняет typo-stp.
+
+matveev:
+  type: book
+  title: Основы построения бесплатформенных инерциальных навигационных систем
+  genre: учеб. пособие
+  author: ["Матвеев, В. В.", "Распопов, В. Я."]
+  publisher: {name: "ЦНИИ «Электроприбор»", location: СПб.}
+  date: 2009
+  page-total: 280
+
+besekersky:
+  type: book
+  title: Теория систем автоматического регулирования
+  author: ["Бесекерский, В. А.", "Попов, Е. П."]
+  edition: "3-е изд., испр."
+  publisher: {name: Наука, location: М.}
+  date: 1975
+  page-total: 768
+
+esp32-ds:
+  type: web
+  title: ESP32 Series Datasheet
+  affiliated:
+    - role: collaborator
+      names: ["Espressif Systems"]
+  date: 2026
+  url: https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf
+
+mpu6050-ds:
+  type: web
+  title: MPU-6000 and MPU-6050 Product Specification
+  genre: Datasheet
+  affiliated:
+    - role: collaborator
+      names: ["TDK InvenSense"]
+  url: https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/mpu-6000-datasheet1.pdf
+
+i2c-spec:
+  type: web
+  title: "UM10204. I2C-bus specification and user manual"
+  affiliated:
+    - role: collaborator
+      names: ["NXP Semiconductors"]
+  date: 2021
+  url: https://www.nxp.com/docs/en/user-guide/UM10204.pdf
+
+mg946r:
+  type: web
+  title: MG946R
+  genre: Servo motor specifications
+  affiliated:
+    - role: collaborator
+      names: ["TowerPro"]
+  url: https://towerpro.com.tw/product/mg946r/
+
+platformio:
+  type: web
+  title: PlatformIO Documentation
+  affiliated:
+    - role: collaborator
+      names: ["PlatformIO"]
+  url: https://docs.platformio.org/en/latest/
+
+esp32-trm:
+  type: web
+  title: ESP32 Technical Reference Manual
+  affiliated:
+    - role: collaborator
+      names: ["Espressif Systems"]
+  date: 2026
+  url: https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf
+
+mpu6050-rm:
+  type: web
+  title: MPU-6000 and MPU-6050 Register Map and Descriptions
+  affiliated:
+    - role: collaborator
+      names: ["TDK InvenSense"]
+  url: https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/mpu-6000-register-map1.pdf
+
+ip2326:
+  type: web
+  title: "IP2326. Boost Charging IC for 2/3 Serial Lithium Battery with 15W Fast Charge"
+  genre: Datasheet
+  affiliated:
+    - role: collaborator
+      names: ["Injoinic"]
+  url: https://www.injoinic.com/api/static/uploads/20250529/20250529120159_6837dc3730336.pdf
+
+mp2307:
+  type: web
+  title: "MP2307. 3A, 23V, 340kHz Synchronous Rectified Step-Down Converter"
+  genre: Datasheet
+  affiliated:
+    - role: collaborator
+      names: ["Monolithic Power Systems"]
+  url: https://www.monolithicpower.com/en/mp2307.html
+
+skundin:
+  type: book
+  title: Литий-ионные аккумуляторы
+  genre: учеб. пособие
+  author: ["Скундин, А. М.", "Кулова, Т. Л.", "Григорьева, О. Ю."]
+  publisher: {name: Изд-во МЭИ, location: М.}
+  date: 2022
+  page-total: 100
+
+arduino-wire:
+  type: web
+  title: Wire library
+  genre: Language reference
+  affiliated:
+    - role: collaborator
+      names: ["Arduino"]
+  url: https://docs.arduino.cc/language-reference/en/functions/communication/wire/
+
+mpu6050-light:
+  type: web
+  title: MPU6050_light
+  genre: Arduino library
+  affiliated:
+    - role: collaborator
+      names: ["rfetick"]
+  url: https://github.com/rfetick/MPU6050_light
+
+esp32-servo:
+  type: web
+  title: ESP32Servo
+  genre: Arduino library
+  author: ["Harrington, Kevin", "Bennett, John K."]
+  url: https://github.com/madhephaestus/ESP32Servo
+
+arduino-esp32:
+  type: web
+  title: Arduino-ESP32 Documentation
+  affiliated:
+    - role: collaborator
+      names: ["Espressif Systems"]
+  url: https://docs.espressif.com/projects/arduino-esp32/en/latest/
