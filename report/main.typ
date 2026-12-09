@@ -63,6 +63,8 @@
   "Перечень элементов"
 ) <list-of-elements>
 #include "document/list-of-elements.typ"
+#counter(page).update(n => n - 1)
+
 
 #appendix(
   "обязательное",

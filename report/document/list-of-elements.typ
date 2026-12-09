@@ -54,6 +54,12 @@
         quantity: 1,
         note: "вход АЦП",
       ),
+      (
+        code: "",
+        name: "",
+        quantity: "",
+        note: "",
+      ),
 
       (
         code: "GB1",
@@ -95,12 +101,18 @@
         quantity: 2,
         note: "подтяжка I2C",
       ),
+      (
+        code: "",
+        name: "",
+        quantity: "",
+        note: "",
+      ),
 
       (
         code: "SA1",
         name: "Выключатель питания, 6 А",
         quantity: 1,
-        note: "тип уточняется",
+        note: "",
       ),
     ),
   ),

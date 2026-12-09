@@ -133,6 +133,15 @@ esp32-servo:
   author: ["Harrington, Kevin", "Bennett, John K."]
   url: https://github.com/madhephaestus/ESP32Servo
 
+espasyncwebserver:
+  type: web
+  title: "ESPAsyncWebServer. Async Web Server for ESP32"
+  genre: Arduino library
+  affiliated:
+    - role: collaborator
+      names: ["ESP32Async"]
+  url: https://github.com/ESP32Async/ESPAsyncWebServer
+
 arduino-esp32:
   type: web
   title: Arduino-ESP32 Documentation
